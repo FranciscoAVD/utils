@@ -6,10 +6,13 @@ src/
 |  |  |--en.json
 |  |  |--es.json
 |  |  |--get-dictionary.ts
-|--proxy.ts // middleware.ts Next 16 < 
+|--proxy.ts // middleware.ts Next v16 < 
 ```
 
 ```typescript
+/*
+@file get-dictionary.ts
+*/
 import "server-only";
 
 const dictionaries = {
@@ -19,8 +22,6 @@ const dictionaries = {
 
 const getDictionary = async (locale: keyof typeof dictionaries) =>
   dictionaries[locale]();
-
-export { getDictionary };
 ```
 
 ```typescript

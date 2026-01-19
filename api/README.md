@@ -93,6 +93,4 @@ function apiResponse(
     status,
   });
 }
-
-export { apiResponse };
 ```
